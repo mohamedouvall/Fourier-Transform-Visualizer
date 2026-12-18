@@ -1,0 +1,10 @@
+*.asv
+*.autosave
+*.m~
+*.log
+replay_pid*.log
+slprj/
+codegen/
+*.slxc
+.DS_Store
+Thumbs.db
