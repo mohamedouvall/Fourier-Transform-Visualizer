@@ -34,3 +34,7 @@ Mohamedou M. Vall
 ## Status
 
 The source was reviewed and prepared for sharing. MATLAB could not be launched in the preparation environment because its MathWorks services connection failed, so the GUI has not been runtime tested after these edits.
+
+## Screenshot
+
+![Fourier Transform Visualizer GUI](gui-screenshot.png)
