@@ -2,6 +2,10 @@
 
 A MATLAB GUI for exploring a signal and its Fourier transform. Choose a waveform, frequency, amplitude, and phase, then click **Plot** to see the time-domain signal, one-sided amplitude spectrum, and phase spectrum.
 
+![Running MATLAB GUI showing a 10 Hz square wave and its spectra](gui-screenshot.png)
+
+[Download the MATLAB figure](FourierTransformVisualizer.fig)
+
 ## Requirements
 
 - MATLAB R2021a or newer (developed with R2024b; earlier releases have not been tested)
@@ -30,11 +34,3 @@ The plot uses 1,000 samples over one second (1,000 Hz sampling rate). Enter a fr
 ## Author
 
 Mohamedou M. Vall
-
-## Status
-
-The source was reviewed and prepared for sharing. MATLAB could not be launched in the preparation environment because its MathWorks services connection failed, so the GUI has not been runtime tested after these edits.
-
-## Screenshot
-
-![Fourier Transform Visualizer GUI](gui-screenshot.png)
